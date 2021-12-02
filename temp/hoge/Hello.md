@@ -1,3 +1,3 @@
-![](avatars_main_128.png)
+![](./temp/hoge/avatars_main_128.png)
 
 [json](result.json)
